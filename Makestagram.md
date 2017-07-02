@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Users can upload photos, follow other users, and like posts.
 
 #### Audience
-[who is this app targeting?]
+Intended for people who want to share their photos and see photos uploaded by others.
 
 #### Experience
-[how will your users interact with this app?]
+When opening the application, users are prompted to log in or sign up with Facebook, Google, or an email address.  After logging in, users are presented with a feed of photos posted by themselves and other users they follow.  To upload a photo, users can use their camera or select a photo from their photo library.
 
 [Back to top ^](#)
 
@@ -35,10 +35,12 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Login Screen
+* 
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Firebase
+* Facebook Login API
 
 #### Views, View Controllers, and other Classes
 * Views
